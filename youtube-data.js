@@ -1,5 +1,11 @@
 const YOUTUBE_VIDEOS = [
   {
+    "title": "เอาชีวิตรอดท่ามกลางฤดูหนาวและฝูงซอมบี้ (พาร์ตเดียวจบ)",
+    "link": "https://www.youtube.com/watch?v=qMqrqIBRR6s",
+    "thumb": "https://i.ytimg.com/vi/qMqrqIBRR6s/mqdefault.jpg",
+    "dateText": "เผยแพร่ 21 ธ.ค. 2569"
+  },
+  {
     "title": "บอกลาชีวิตชาวไร่ สู่เมืองใหญ่! - รีวิว & สอนลง Mod Downtown Zuzu | Stardew Valley 1.6 ไทย | GNK",
     "link": "https://www.youtube.com/watch?v=c_Lqp7f6psE",
     "thumb": "https://i.ytimg.com/vi/c_Lqp7f6psE/mqdefault.jpg",
@@ -28,11 +34,5 @@ const YOUTUBE_VIDEOS = [
     "link": "https://www.youtube.com/watch?v=p2mYmHIK_c0",
     "thumb": "https://i.ytimg.com/vi/p2mYmHIK_c0/mqdefault.jpg",
     "dateText": "เผยแพร่ 4 ธ.ค. 2569"
-  },
-  {
-    "title": "อัปเดต Mod Dynamic Shader 1.1.1 เพิ่ม God Rays, เงาสะท้อนบนน้ำ ฯลฯ | Stardew Valley 1.6 ไทย | GNK",
-    "link": "https://www.youtube.com/watch?v=14yAn-nEfzk",
-    "thumb": "https://i.ytimg.com/vi/14yAn-nEfzk/mqdefault.jpg",
-    "dateText": "เผยแพร่ 2 ธ.ค. 2569"
   }
 ];
