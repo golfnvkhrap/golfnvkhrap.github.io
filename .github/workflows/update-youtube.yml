@@ -18,12 +18,38 @@ jobs:
       - name: Fetch YouTube RSS and build youtube-data.js
         run: |
           python3 -c '
-          import urllib.request, xml.etree.ElementTree as ET, json
+          import urllib.request, urllib.error, xml.etree.ElementTree as ET, json, time, random
           from datetime import datetime
 
           url = "https://www.youtube.com/feeds/videos.xml?channel_id=UC9j3Fl0tRoVuwna-9UB0Rpw"
-          req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-          xml_data = urllib.request.urlopen(req, timeout=15).read()
+          headers = {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+              "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+              "Accept-Language": "th-TH,th;q=0.9,en-US;q=0.8,en;q=0.7",
+              "Cache-Control": "no-cache"
+          }
+
+          xml_data = None
+          for attempt in range(1, 6):
+              try:
+                  req = urllib.request.Request(url, headers=headers)
+                  xml_data = urllib.request.urlopen(req, timeout=20).read()
+                  print(f"ดึงข้อมูลสำเร็จในรอบที่ {attempt}")
+                  break
+              except urllib.error.HTTPError as e:
+                  print(f"รอบที่ {attempt} ติด Error {e.code}: {e.reason}")
+                  if attempt < 5:
+                      wait_time = attempt * 5 + random.randint(1, 5)
+                      print(f"รอ {wait_time} วินาที แล้วลองใหม่...")
+                      time.sleep(wait_time)
+              except Exception as e:
+                  print(f"รอบที่ {attempt} เกิดข้อผิดพลาด: {e}")
+                  if attempt < 5:
+                      time.sleep(5)
+
+          if not xml_data:
+              print("ไม่สามารถดึงข้อมูลจาก YouTube ได้ในรอบนี้ ข้ามการอัปเดตไปก่อน")
+              exit(0)
 
           root = ET.fromstring(xml_data)
           ns = {"atom": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
@@ -52,6 +78,7 @@ jobs:
           if videos:
               with open("youtube-data.js", "w", encoding="utf-8") as f:
                   f.write("const YOUTUBE_VIDEOS = " + json.dumps(videos, ensure_ascii=False, indent=2) + ";\n")
+              print(f"อัปเดตไฟล์ youtube-data.js เรียบร้อย ({len(videos)} คลิป)")
           '
 
       - name: Commit updated youtube-data.js
