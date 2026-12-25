@@ -1,5 +1,11 @@
 const YOUTUBE_VIDEOS = [
   {
+    "title": "8 อันดับ แผนที่ฟาร์ม อันไหนน่าเล่นที่สุด!! | Stardew Valley 1.6 ไทย | GNK",
+    "link": "https://www.youtube.com/watch?v=zmlJpNWlqnA",
+    "thumb": "https://i.ytimg.com/vi/zmlJpNWlqnA/mqdefault.jpg",
+    "dateText": "เผยแพร่ 25 ธ.ค. 2569"
+  },
+  {
     "title": "เอาชีวิตรอดท่ามกลางฤดูหนาวและฝูงซอมบี้ (พาร์ตเดียวจบ)",
     "link": "https://www.youtube.com/watch?v=qMqrqIBRR6s",
     "thumb": "https://i.ytimg.com/vi/qMqrqIBRR6s/mqdefault.jpg",
@@ -28,11 +34,5 @@ const YOUTUBE_VIDEOS = [
     "link": "https://www.youtube.com/watch?v=GF_yr0Feb9M",
     "thumb": "https://i.ytimg.com/vi/GF_yr0Feb9M/mqdefault.jpg",
     "dateText": "เผยแพร่ 6 ธ.ค. 2569"
-  },
-  {
-    "title": "เล่นเกมง่ายขึ้น 100%!! - สอนใช้งาน Mod \"CJB Cheats Menu\" | Stardew Valley 1.6 ไทย | GNK",
-    "link": "https://www.youtube.com/watch?v=p2mYmHIK_c0",
-    "thumb": "https://i.ytimg.com/vi/p2mYmHIK_c0/mqdefault.jpg",
-    "dateText": "เผยแพร่ 4 ธ.ค. 2569"
   }
 ];
