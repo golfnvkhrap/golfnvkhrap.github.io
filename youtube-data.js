@@ -1,5 +1,11 @@
 const YOUTUBE_VIDEOS = [
   {
+    "title": "10 Mod เปลี่ยน Cursor ให้น่ารักแถมเล่นง่ายขึ้น!! | Stardew Valley 1.6 ไทย | GNK",
+    "link": "https://www.youtube.com/watch?v=4QeEwjg95VE",
+    "thumb": "https://i.ytimg.com/vi/4QeEwjg95VE/mqdefault.jpg",
+    "dateText": "เผยแพร่ 27 ธ.ค. 2569"
+  },
+  {
     "title": "8 อันดับ แผนที่ฟาร์ม อันไหนน่าเล่นที่สุด!! | Stardew Valley 1.6 ไทย | GNK",
     "link": "https://www.youtube.com/watch?v=zmlJpNWlqnA",
     "thumb": "https://i.ytimg.com/vi/zmlJpNWlqnA/mqdefault.jpg",
@@ -28,11 +34,5 @@ const YOUTUBE_VIDEOS = [
     "link": "https://www.youtube.com/watch?v=WmnHKpSkaqw",
     "thumb": "https://i.ytimg.com/vi/WmnHKpSkaqw/mqdefault.jpg",
     "dateText": "เผยแพร่ 11 ธ.ค. 2569"
-  },
-  {
-    "title": "24 ชั่วโมง ชีวิตหลังแต่งงานกับเอลเลียต \"หนุ่มนักเขียนสุดโรแมนติก\" (พาร์ตเดียวจบ)",
-    "link": "https://www.youtube.com/watch?v=GF_yr0Feb9M",
-    "thumb": "https://i.ytimg.com/vi/GF_yr0Feb9M/mqdefault.jpg",
-    "dateText": "เผยแพร่ 6 ธ.ค. 2569"
   }
 ];
