@@ -1,5 +1,11 @@
 const YOUTUBE_VIDEOS = [
   {
+    "title": "10 Mod เล่นกับเพื่อนสนุกขึ้นแบบไม่กดดัน (อัปเดตล่าสุด!) | Stardew Valley 1.6.15 ไทย | GNK",
+    "link": "https://www.youtube.com/watch?v=2IWxyfoQjTU",
+    "thumb": "https://i.ytimg.com/vi/2IWxyfoQjTU/mqdefault.jpg",
+    "dateText": "เผยแพร่ 29 ธ.ค. 2569"
+  },
+  {
     "title": "10 Mod เปลี่ยน Cursor ให้น่ารักแถมเล่นง่ายขึ้น!! | Stardew Valley 1.6 ไทย | GNK",
     "link": "https://www.youtube.com/watch?v=4QeEwjg95VE",
     "thumb": "https://i.ytimg.com/vi/4QeEwjg95VE/mqdefault.jpg",
@@ -28,11 +34,5 @@ const YOUTUBE_VIDEOS = [
     "link": "https://www.youtube.com/watch?v=9-JlDls914A",
     "thumb": "https://i.ytimg.com/vi/9-JlDls914A/mqdefault.jpg",
     "dateText": "เผยแพร่ 15 ธ.ค. 2569"
-  },
-  {
-    "title": "เมื่อลูกโตขึ้นและช่วยทำฟาร์ม 7 วัน - รีวิว & สอนลง Mod Growing Children | Stardew Valley 1.6 | GNK",
-    "link": "https://www.youtube.com/watch?v=WmnHKpSkaqw",
-    "thumb": "https://i.ytimg.com/vi/WmnHKpSkaqw/mqdefault.jpg",
-    "dateText": "เผยแพร่ 11 ธ.ค. 2569"
   }
 ];
