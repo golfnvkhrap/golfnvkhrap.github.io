@@ -1,9 +1,9 @@
 const YOUTUBE_VIDEOS = [
   {
-    "title": "เผลอไป (Eyes on you) - 7526xd (Prod. 84prod.)",
-    "link": "https://www.youtube.com/watch?v=MlCsavfxD5Y",
-    "thumb": "https://i.ytimg.com/vi/MlCsavfxD5Y/mqdefault.jpg",
-    "dateText": "เผยแพร่ 29 ธ.ค. 2569"
+    "title": "GOLFNVKHRAP - เผลอไป (Eyes on you) [Lyric Video]",
+    "link": "https://www.youtube.com/watch?v=OyHBpEsXd3s",
+    "thumb": "https://i.ytimg.com/vi/OyHBpEsXd3s/mqdefault.jpg",
+    "dateText": "เผยแพร่ 30 ธ.ค. 2569"
   },
   {
     "title": "10 Mod เล่นกับเพื่อนสนุกขึ้นแบบไม่กดดัน (อัปเดตล่าสุด!) | Stardew Valley 1.6.15 ไทย | GNK",
