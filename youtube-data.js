@@ -1,5 +1,11 @@
 const YOUTUBE_VIDEOS = [
   {
+    "title": "GOLFNVKHRAP - ภาพสะท้อน (Reflection) [Lyric Video]",
+    "link": "https://www.youtube.com/watch?v=NneOz05Up2M",
+    "thumb": "https://i.ytimg.com/vi/NneOz05Up2M/mqdefault.jpg",
+    "dateText": "เผยแพร่ 31 ธ.ค. 2569"
+  },
+  {
     "title": "GOLFNVKHRAP - เผลอไป (Eyes on you) [Lyric Video]",
     "link": "https://www.youtube.com/watch?v=OyHBpEsXd3s",
     "thumb": "https://i.ytimg.com/vi/OyHBpEsXd3s/mqdefault.jpg",
@@ -28,11 +34,5 @@ const YOUTUBE_VIDEOS = [
     "link": "https://www.youtube.com/watch?v=qMqrqIBRR6s",
     "thumb": "https://i.ytimg.com/vi/qMqrqIBRR6s/mqdefault.jpg",
     "dateText": "เผยแพร่ 21 ธ.ค. 2569"
-  },
-  {
-    "title": "บอกลาชีวิตชาวไร่ สู่เมืองใหญ่! - รีวิว & สอนลง Mod Downtown Zuzu | Stardew Valley 1.6 ไทย | GNK",
-    "link": "https://www.youtube.com/watch?v=c_Lqp7f6psE",
-    "thumb": "https://i.ytimg.com/vi/c_Lqp7f6psE/mqdefault.jpg",
-    "dateText": "เผยแพร่ 18 ธ.ค. 2569"
   }
 ];
