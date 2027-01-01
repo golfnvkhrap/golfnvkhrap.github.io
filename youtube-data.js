@@ -1,15 +1,21 @@
 const YOUTUBE_VIDEOS = [
   {
+    "title": "GOLFNVKHRAP - ชอบนะ...รับไหม (Still You) [Lyric Video]",
+    "link": "https://www.youtube.com/watch?v=69tA7sQvnOQ",
+    "thumb": "https://i.ytimg.com/vi/69tA7sQvnOQ/mqdefault.jpg",
+    "dateText": "เผยแพร่ 1 ม.ค. 2570"
+  },
+  {
+    "title": "GOLFNVKHRAP - เผลอไป (Eyes on you) [Lyric Video]",
+    "link": "https://www.youtube.com/watch?v=L1dXcU2tZVM",
+    "thumb": "https://i.ytimg.com/vi/L1dXcU2tZVM/mqdefault.jpg",
+    "dateText": "เผยแพร่ 1 ม.ค. 2570"
+  },
+  {
     "title": "GOLFNVKHRAP - ภาพสะท้อน (Reflection) [Lyric Video]",
     "link": "https://www.youtube.com/watch?v=NneOz05Up2M",
     "thumb": "https://i.ytimg.com/vi/NneOz05Up2M/mqdefault.jpg",
     "dateText": "เผยแพร่ 31 ธ.ค. 2569"
-  },
-  {
-    "title": "GOLFNVKHRAP - เผลอไป (Eyes on you) [Lyric Video]",
-    "link": "https://www.youtube.com/watch?v=OyHBpEsXd3s",
-    "thumb": "https://i.ytimg.com/vi/OyHBpEsXd3s/mqdefault.jpg",
-    "dateText": "เผยแพร่ 30 ธ.ค. 2569"
   },
   {
     "title": "10 Mod เล่นกับเพื่อนสนุกขึ้นแบบไม่กดดัน (อัปเดตล่าสุด!) | Stardew Valley 1.6.15 ไทย | GNK",
@@ -28,11 +34,5 @@ const YOUTUBE_VIDEOS = [
     "link": "https://www.youtube.com/watch?v=zmlJpNWlqnA",
     "thumb": "https://i.ytimg.com/vi/zmlJpNWlqnA/mqdefault.jpg",
     "dateText": "เผยแพร่ 25 ธ.ค. 2569"
-  },
-  {
-    "title": "เอาชีวิตรอดท่ามกลางฤดูหนาวและฝูงซอมบี้ (พาร์ตเดียวจบ)",
-    "link": "https://www.youtube.com/watch?v=qMqrqIBRR6s",
-    "thumb": "https://i.ytimg.com/vi/qMqrqIBRR6s/mqdefault.jpg",
-    "dateText": "เผยแพร่ 21 ธ.ค. 2569"
   }
 ];
