@@ -1,9 +1,27 @@
 const YOUTUBE_VIDEOS = [
   {
-    "title": "GOLFNVKHRAP - ชอบนะ...รับไหม (Still You) [Lyric Video]",
-    "link": "https://www.youtube.com/watch?v=69tA7sQvnOQ",
-    "thumb": "https://i.ytimg.com/vi/69tA7sQvnOQ/mqdefault.jpg",
-    "dateText": "เผยแพร่ 1 ม.ค. 2570"
+    "title": "พระจันทร์กับฉัน",
+    "link": "https://www.youtube.com/watch?v=eidGkVHrWCg",
+    "thumb": "https://i.ytimg.com/vi/eidGkVHrWCg/mqdefault.jpg",
+    "dateText": "เผยแพร่ 2 ม.ค. 2570"
+  },
+  {
+    "title": "อีกไม่นานหรอก (Prod. By Viroft Beatz)",
+    "link": "https://www.youtube.com/watch?v=6WSXYm8XeZo",
+    "thumb": "https://i.ytimg.com/vi/6WSXYm8XeZo/mqdefault.jpg",
+    "dateText": "เผยแพร่ 2 ม.ค. 2570"
+  },
+  {
+    "title": "เธอไม่ชอบเราไม่เป็นไรแต่เราชอบเธอ (Prod. By Viroft Beatz)",
+    "link": "https://www.youtube.com/watch?v=Iz12LFxCwM8",
+    "thumb": "https://i.ytimg.com/vi/Iz12LFxCwM8/mqdefault.jpg",
+    "dateText": "เผยแพร่ 2 ม.ค. 2570"
+  },
+  {
+    "title": "ชอบนะ...รับไหม (Still You) [Prod. By 84prod.]",
+    "link": "https://www.youtube.com/watch?v=5pQbinyucbI",
+    "thumb": "https://i.ytimg.com/vi/5pQbinyucbI/mqdefault.jpg",
+    "dateText": "เผยแพร่ 2 ม.ค. 2570"
   },
   {
     "title": "GOLFNVKHRAP - เผลอไป (Eyes on you) [Lyric Video]",
@@ -16,23 +34,5 @@ const YOUTUBE_VIDEOS = [
     "link": "https://www.youtube.com/watch?v=NneOz05Up2M",
     "thumb": "https://i.ytimg.com/vi/NneOz05Up2M/mqdefault.jpg",
     "dateText": "เผยแพร่ 31 ธ.ค. 2569"
-  },
-  {
-    "title": "10 Mod เล่นกับเพื่อนสนุกขึ้นแบบไม่กดดัน (อัปเดตล่าสุด!) | Stardew Valley 1.6.15 ไทย | GNK",
-    "link": "https://www.youtube.com/watch?v=2IWxyfoQjTU",
-    "thumb": "https://i.ytimg.com/vi/2IWxyfoQjTU/mqdefault.jpg",
-    "dateText": "เผยแพร่ 29 ธ.ค. 2569"
-  },
-  {
-    "title": "10 Mod เปลี่ยน Cursor ให้น่ารักแถมเล่นง่ายขึ้น!! | Stardew Valley 1.6 ไทย | GNK",
-    "link": "https://www.youtube.com/watch?v=4QeEwjg95VE",
-    "thumb": "https://i.ytimg.com/vi/4QeEwjg95VE/mqdefault.jpg",
-    "dateText": "เผยแพร่ 27 ธ.ค. 2569"
-  },
-  {
-    "title": "8 อันดับ แผนที่ฟาร์ม อันไหนน่าเล่นที่สุด!! | Stardew Valley 1.6 ไทย | GNK",
-    "link": "https://www.youtube.com/watch?v=zmlJpNWlqnA",
-    "thumb": "https://i.ytimg.com/vi/zmlJpNWlqnA/mqdefault.jpg",
-    "dateText": "เผยแพร่ 25 ธ.ค. 2569"
   }
 ];
